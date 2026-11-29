@@ -10,7 +10,7 @@ If you've never heard of CDN or CloudFront before, don't worry. we'll start from
 5. Setting Up CloudFront on AWS
 6. Use Cases and Scenarios
 7. Tips and Best Practices
-8. Conclusion
+8. Conclusion 
 
 ## 1. Introduction to Content Delivery Networks (CDN)
 

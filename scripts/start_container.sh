@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-# Pull the Docker image from Docker Hub
+# Pull the Docker image from Docker Hub 
 docker pull iamyekinniyayaisaiah/simple-python-app2 
 
 # Run the Docker image as a container 

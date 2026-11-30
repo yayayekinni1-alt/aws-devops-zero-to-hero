@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set +e
 
 # Stop the running container (if any)
 CONTAINERID=$(docker ps | awk 'NR==2 { print $1 }')

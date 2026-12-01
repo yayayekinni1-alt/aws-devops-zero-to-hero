@@ -14,5 +14,5 @@ if [ -n "$CONTAINER_IM" ]; then
 echo "Found Images: $CONTAINER_IM"
 docker rmi -f $CONTAINER_IM
 else
-echo "No running IMAGES"
+echo "No Images Found"
 fi
